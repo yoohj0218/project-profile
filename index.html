@@ -1,0 +1,534 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HYEJUNG-PORTFOLIO</title>
+	<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="css/style.css" >	
+	<script  src="js/jquery-2.1.1.min.js"></script>
+	<script  src="js/jquery.mousewheel.min.js"></script>
+	<script  src="js/custom.js"></script>
+</head>
+<body>
+
+<!-- 로고 -->
+<h1><a href="#">YooHyeJung!</a></h1>
+
+<!-- 주 메뉴 -->
+<ul id="menu">
+	<li class="on"><a href="#">HOME</a></li>
+	<li><a href="#">PROFILE</a></li>
+	<li><a href="#">Web(PC)</a></li>
+	<li><a href="#">Mobile Web</a></li>
+	<li><a href="#">RESPONSIVE</a></li>
+</ul>
+
+<!-- 전체 페이지 -->
+<div id="wrap">
+		<!-- 인트로 화면 -->
+	<div class="portfolio_intro">
+		<div class="svg-frame">
+			<svg id="text"
+				viewBox="0 0 800 180"
+				xmlns="http://www.w3.org/2000/svg">
+				<!-- 그라데이션 정의 -->
+				<defs>
+					<linearGradient id="helloGradient"
+						x1="0%" y1="0%"
+						x2="100%" y2="100%">
+
+						<stop offset="0%" stop-color="#211C84"/>
+						<stop offset="20%" stop-color="#4D55CC"/>
+						<stop offset="65%" stop-color="#7A73D1"/>
+						<stop offset="100%" stop-color="#B5A8D5"/>
+
+					</linearGradient>
+				</defs>
+				<!-- HELLO 글자 -->
+				<text x="50%"
+					y="50%"
+					text-anchor="middle"
+					dominant-baseline="middle"
+					fill="url(#helloGradient)">
+					HELLO.
+				</text>
+			</svg>
+		</div>
+	</div>
+
+	<!-- 첫 번째 박스 -->
+	<section class="home">
+		<div class="year">
+			<span>2026</span>
+			<span>Web Publisher &amp; Designer</span>
+		</div>
+		<div class="main">
+			<h2>PORTFOLIO</h2>
+			<div class="label">
+				<ul>
+					<li class="flower"><img src="./img/flower1.png" alt=""></li>
+					<li class="my">My Name</li>
+					<li class="is">is</li>
+					<li class="name">Yoo Hye Jung</li>
+					<li class="flower2"><img src="./img/flower2.png" alt=""></li>
+					<li class="web">WEB PUBLISHER</li>
+					<li class="uiux">UI/UX DESIGNER</li>
+				</ul>
+			</div>	
+		</div>
+		<p>전체화면을 권장합니다.</p>
+	</section>
+	
+	<!-- 두 번째 박스 -->
+	<section class="about">
+		<div class="year">
+			<span>2026</span>
+			<span>Web Publisher &amp; Designer</span>
+		</div>
+		<div class="about_area">
+			<div class="flex_box">
+				<div class="left_box">
+					<h2>About me</h2>
+					<img src="./img/img_ex2.png" alt="">
+					<span><strong>유혜정 </strong>Yoo Hye Jung</span>
+					<ul>
+						<li>
+							<dl>
+								<dt>Birth</dt>
+								<dd>1994.02.18</dd>
+							</dl>
+						</li>
+						<li>
+							<dl>
+								<dt>Tel</dt>
+								<dd>010-7530-3783</dd>
+							</dl>
+						</li>
+						<li>
+							<dl>
+								<dt>E-mail</dt>
+								<dd>dbgp555@naver.com</dd>
+							</dl>
+						</li>
+					</ul>
+				</div>
+				<div class="right_box">
+					<div class="txt_upbox">
+						<p class="intro1">끊임없이 배우고 도전하며, 가능성을 결과물로 만들어가는<span>웹 퍼블리셔 유혜정입니다.</span></p>
+						<p class="intro2">디자인의 의도를 이해하고, 사용자가 편리하게 이용할 수 있는 화면을 구현합니다.<br>
+							문제를 해결하며 완성도를 높이고, 디자인과 개발을 균형 있게 이해하는 웹퍼블리셔로 성장하겠습니다.
+						</p>
+						<ul class="intro3">
+							<li>
+								<dl>
+									<dt>Education</dt>
+									<dd>2026 그린컴퓨터 UI/UX 디자인&코딩 수료</dd>
+								</dl>
+							</li>
+							<li class="strengths">
+								<span>My Strengths</span>
+								<ul class="st_list">
+									<li>
+										성실함 (Diligence)
+									</li>
+									<li>
+										책임감 (Responsibility)
+									</li>
+									<li>
+										끈기 (Perseverance)
+									</li>
+								</ul>
+							</li>
+							<li class="skill">
+								<span>Skill</span>
+								<ul class="skill_list">
+									<li>
+										<dl>
+											<dt>Publishing</dt>
+											<dd>HTML5</dd>
+											<dd>CSS3</dd>
+											<dd>Responsive Web</dd>
+										</dl>
+									</li>
+									<li>
+										<dl>
+											<dt>Development</dt>
+											<dd>JavaScript</dd>
+											<dd>jQuery</dd>
+											<dd>AJAX · JSON</dd>
+										</dl>
+									</li>
+									<li>
+										<dl>
+											<dt>Tools</dt>
+											<dd>Git · GitHub</dd>
+											<dd>Figma</dd>
+											<dd>Adobe Photoshop</dd>
+										</dl>
+									</li>
+								</ul>
+
+							</li>
+						</ul>
+					</div>
+					<div class="link_btn">
+						<ul>
+							<li><a class="resume btn btn--stripe" href="./resume/resume.html" target="_blank">Resume</a></li>
+							<li><a class="board btn btn--stripe" href="./storyboard.pdf" target="_blank">Storyboard</a></li>
+							<li><a class="git btn btn--stripe" href="https://github.com/yoohj0218" target="_blank">GitHub</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="flower_box">
+			<ul>
+				<li class="f1"><img src="./img/flower1.png" alt=""></li>
+				<li class="f2"><img src="./img/flower1.png" alt=""></li>
+				<li class="f3"><img src="./img/flower1.png" alt=""></li>
+				<li class="f4"><img src="./img/flower1.png" alt=""></li>
+			</ul>
+		</div>
+		<p>전체화면을 권장합니다.</p>
+	</section>
+	
+	<!-- 세 번째 박스 -->
+	<section class="pc">
+		<div class="year">
+			<span>2026</span>
+			<span>Web Publisher &amp; Designer</span>
+		</div>
+		<div class="pc_area">
+			<div class="pc_left">
+				<div>
+					<img src="./img/pc.png" alt="">
+				</div>
+				<img class="pc_gif" src="./img/pc_web.gif" alt="">
+			</div>
+			<div class="pc_right">
+				<span class="content1">01. 기업형 웹사이트 PC</span>
+				<h2>신풍제약주식회사_PC</h2>
+				<a href="https://yoohj0218.mycafe24.com/" class="cta" target="_blank">
+					<span>visit Site</span>
+					<svg width="13px" height="10px" viewBox="0 0 13 10">
+						<path d="M1,5 L11,5"></path>
+						<polyline points="8 1 12 5 8 9"></polyline>
+					</svg>
+				</a>
+				<p>신풍제약의 복잡한 정보 구조를 개선하고,<br>기업의 핵심 가치와 주요 정보를 명확하게 전달하는 웹사이트 제작했습니다.</p>
+				<div class="keyword">
+					<ul>
+						<li>
+							<dl>
+								<dt>Structure</dt>
+								<dd>복잡한 메뉴 구조 개선 및 정보 체계 정리</dd>
+							</dl>
+						</li>
+						<li>
+							<dl>
+								<dt>Focus</dt>
+								<dd>핵심 콘텐츠 중심의 우선순위 설계</dd>
+							</dl>
+						</li>
+						<li>
+							<dl>
+								<dt>Clarity</dt>
+								<dd>기업의 가치와 주요 정보를 직관적으로 전달</dd>
+							</dl>
+						</li>
+					</ul>
+				</div>
+				<ul class="pcweb_txt2">
+					<li>
+						<dl>
+							<dt>제작기간</dt>
+							<dd>1개월</dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>제작인원</dt>
+							<dd>1인 제작(기여도100%)</dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="pcweb_txt3">
+					<li>
+						<dl>
+							<dt>Color</dt>
+							<dd><img src="./img/sh_color1.png" alt="#0056B8"></dd>
+							<dd><img src="./img/sh_color2.png" alt="#00AB51"></dd>
+							<dd><img src="./img/sh_color3.png" alt="#34483F"></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Font</dt>
+							<dd>Noto sans KR / Google Sans Flex</dd>
+						</dl>
+					</li>
+				</ul>
+				<div class="skill">
+					<strong>제작스킬</strong>
+					<ul>
+						<li><img src="./img/vscode.png" alt=""></li>
+						<li><img src="./img/html5.png" alt=""></li>
+						<li><img src="./img/css3.png" alt=""></li>
+						<li><img src="./img/js.png" alt=""></li>
+						<li><img src="./img/jquery.png" alt=""></li>
+						<li><img src="./img/ajax.png" alt=""></li>
+						<li><img src="./img/json.png" alt=""></li>
+						<li><img src="./img/figma.png" alt=""></li>
+						<li><img src="./img/photoshop.png" alt=""></li>
+						<li><img src="./img/w3c.png" alt=""></li>
+						<li><img src="./img/wa.png" alt=""></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="flower_box">
+			<ul>
+				<li class="f1"><img src="./img/flower3.png" alt=""></li>
+				<li class="f2"><img src="./img/flower3.png" alt=""></li>
+			</ul>
+		</div>
+		<p>전체화면을 권장합니다.</p>
+	</section>
+	
+	<!-- 네 번째 박스 -->
+	<section class="mobile">
+		<div class="year">
+			<span>2026</span>
+			<span>Web Publisher &amp; Designer</span>
+		</div>
+		<div class="mobile_area">
+			<div class="mobile_left">
+				<video autoplay loop muted><source src="./img/mobile_gif.webm" type="video/webm"></video>
+			</div>
+			<div class="mobile_right">
+				<span class="content2">02. 기업형 모바일 웹 사이트</span>
+				<h2>신풍제약주식회사_MOBILE</h2>
+				<a href="#mobile" class="cta" onclick="openPopupCenter('https://yoohj0218.mycafe24.com/mobile/', 'MyPopup', 440, 800)" target="_blank">
+					<span>visit Site</span>
+					<svg width="13px" height="10px" viewBox="0 0 13 10">
+						<path d="M1,5 L11,5"></path>
+						<polyline points="8 1 12 5 8 9"></polyline>
+					</svg>
+				</a>
+				<p>PC 중심의 콘텐츠를 모바일 환경에 맞게 재구성하고,<br>작은 화면에서도 주요 정보를 편리하게 탐색할 수 있도록 설계하였습니다.</p>
+				<ul class="keyword2">
+					<li>
+						<dl>
+							<dt>Layout</dt>
+							<dd>모바일 화면에 최적화된 레이아웃 구성</dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Navigation</dt>
+							<dd>간결하고 편리한 정보 탐색 구조</dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Readability</dt>
+							<dd>모바일 환경에 맞춘 가독성 높은 콘텐츠 구성</dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="mobile_txt2">
+					<li>
+						<dl>
+							<dt>제작기간</dt>
+							<dd>2주</dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>제작인원</dt>
+							<dd>1인 제작(기여도100%)</dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="mobile_txt3">
+					<li>
+						<dl>
+							<dt>Color</dt>
+							<dd><img src="./img/sh_color1.png" alt="#0056B8"></dd>
+							<dd><img src="./img/sh_color2.png" alt="#00AB51"></dd>
+							<dd><img src="./img/sh_color3.png" alt="#34483F"></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Font</dt>
+							<dd>Noto sans KR / Google Sans Flex</dd>
+						</dl>
+					</li>
+				</ul>
+				<div class="mobile_skill">
+					<strong>제작스킬</strong>
+					<ul>
+						<li><img src="./img/vscode.png" alt=""></li>
+						<li><img src="./img/html5.png" alt=""></li>
+						<li><img src="./img/css3.png" alt=""></li>
+						<li><img src="./img/js.png" alt=""></li>
+						<li><img src="./img/jquery.png" alt=""></li>
+						<li><img src="./img/ajax.png" alt=""></li>
+						<li><img src="./img/json.png" alt=""></li>
+						<li><img src="./img/figma.png" alt=""></li>
+						<li><img src="./img/photoshop.png" alt=""></li>
+						<li><img src="./img/w3c.png" alt=""></li>
+						<li><img src="./img/wa.png" alt=""></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="flower_box">
+			<ul>
+				<li class="f1"><img src="./img/flower3.png" alt=""></li>
+				<li class="f2"><img src="./img/flower3.png" alt=""></li>
+			</ul>
+		</div>
+		<p>전체화면을 권장합니다.</p>
+	</section>
+
+	<!-- 다섯 번째 박스 -->
+	<section class="responsive">
+		<div class="year">
+			<span>2026</span>
+			<span>Web Publisher &amp; Designer</span>
+		</div>
+		<div class="responsive_area">
+			<div class="responsive_left">
+				<div>
+					<img src="./img/pc2.png" alt="">
+				</div>
+				<img class="rw_gif" src="./img/rw_web.gif" alt="">
+			</div>
+			<div class="responsive_right">
+				<span class="content3">03. 반응형 웹 사이트</span>
+				<h2>Boston Dynamics</h2>
+				<a href="https://yoohj0218.mycafe24.com/media/" class="cta" target="_blank">
+					<span>visit Site</span>
+					<svg width="13px" height="10px" viewBox="0 0 13 10">
+						<path d="M1,5 L11,5"></path>
+						<polyline points="8 1 12 5 8 9"></polyline>
+					</svg>
+				</a>
+				<p>다양한 디바이스 환경에 맞춰 콘텐츠와 레이아웃을 유연하게 재구성하고, 일관된 브랜드 경험과 편리한 정보 탐색을 제공하는 반응형 웹사이트 구현했습니다.</p>
+				<ul class="keyword3">
+					<li>
+						<dl>
+							<dt>Responsive</dt>
+							<dd>PC · Tablet · Mobile 해상도에 따른 유연한 화면 구성</dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Consistency</dt>
+							<dd>디바이스별 변화에도 일관되게 유지되는 브랜드 이미지</dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Usability</dt>
+							<dd>다양한 화면 환경에서 편리한 콘텐츠 사용과 가독성유지</dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="responsive_txt2">
+					<li>
+						<dl>
+							<dt>제작기간</dt>
+							<dd>3주</dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>제작인원</dt>
+							<dd>1인 제작(기여도100%)</dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="responsive_txt3">
+					<li>
+						<dl>
+							<dt>Color</dt>
+							<dd><img src="./img/bd_color1.png" alt="#0056B8"></dd>
+							<dd><img src="./img/bd_color2.png" alt="#00AB51"></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Font</dt>
+							<dd>Oxanium / Inter</dd>
+						</dl>
+					</li>
+				</ul>
+				<div class="responsive_skill">
+					<strong>제작스킬</strong>
+					<ul>
+						<li><img src="./img/vscode.png" alt=""></li>
+						<li><img src="./img/html5.png" alt=""></li>
+						<li><img src="./img/css3.png" alt=""></li>
+						<li><img src="./img/js.png" alt=""></li>
+						<li><img src="./img/jquery.png" alt=""></li>
+						<li><img src="./img/ajax.png" alt=""></li>
+						<li><img src="./img/json.png" alt=""></li>
+						<li><img src="./img/figma.png" alt=""></li>
+						<li><img src="./img/photoshop.png" alt=""></li>
+						<li><img src="./img/w3c.png" alt=""></li>
+						<li><img src="./img/wa.png" alt=""></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="flower_box">
+			<ul>
+				<li class="f1"><img src="./img/flower4.png" alt=""></li>
+				<li class="f2"><img src="./img/flower4.png" alt=""></li>
+			</ul>
+		</div>
+		<p>전체화면을 권장합니다.</p>
+	</section>
+</div>	
+
+<script>
+function openPopupCenter(url, title, w, h) {
+    // 사용자의 모니터 화면 크기를 가져옴
+    const dualScreenLeft = window.screenLeft !== undefined ? window.screenLeft : window.screenX;
+    const dualScreenTop = window.screenTop !== undefined ? window.screenTop : window.screenY;
+
+    const width = window.innerWidth ? window.innerWidth : document.documentElement.clientWidth ? document.documentElement.clientWidth : screen.width;
+    const height = window.innerHeight ? window.innerHeight : document.documentElement.clientHeight ? document.documentElement.clientHeight : screen.height;
+
+    // 중앙 좌표 계산
+    const systemZoom = width / window.screen.availWidth;
+    const left = (width - w) / 2 / systemZoom + dualScreenLeft;
+    const top = (height - h) / 2 / systemZoom + dualScreenTop;
+    
+    // 새 창 열기
+    const newWindow = window.open(url, title, `width=${w},height=${h},top=${top},left=${left},scrollbars=yes,resizable=yes`);
+
+    if (window.focus) newWindow.focus();
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

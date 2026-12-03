@@ -86,12 +86,13 @@ header .head_ttl .profile ul li dl dt{width:80px;font-weight: 600;color: #00355A
 #contentArea .certificate .toggle-container dd:nth-of-type(2) {width: 34%;flex-shrink: 0;}
 
 /* footer */
-footer .footer_inner { background: #000; color: #fff; text-align: center; padding: 20px 0;}
-footer .footer_inner p { font-weight: 100; }
-footer .footer_inner a { display:flex; color: #666;; justify-content: center; margin: 20px 0; padding: 10px; overflow: hidden; transition: all .5s; align-items: center;}
-footer .footer_inner a:hover { color: #fff}
-footer .footer_inner a i { transition: all 1s; font-size: 3rem; margin: 0 10px;}
-footer .footer_inner a:hover i { color: #fff; transform: translateX(10px) translateY(-70px);}
+footer .footer_inner { background: #000; color: #fff; text-align: center; padding: 40px 0;}
+footer .footer_inner p {font-weight: 500;}
+footer .footer_inner a {display:flex; color: #fff; justify-content: center;gap:15px;padding: 10px; overflow: hidden; transition: all .5s; align-items: center;font-family: 'A2z';font-weight: 500;
+width: 300px;margin: 0 auto;border: 1px solid #fff;border-radius: 50px;}
+footer .footer_inner a:hover {color: #c1a4ff;border:1px solid #c1a4ff;}
+footer .footer_inner a i { transition: all 1s; font-size: 1.5rem; margin: 0 10px;}
+footer .footer_inner a:hover i { color: #c1a4ff; transform: translateX(10px) translateY(-70px);}
 
 @media screen and (max-width:1024px) {
     header .head_ttl h2 { font-size: 4vw;}
